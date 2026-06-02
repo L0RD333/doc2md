@@ -1,0 +1,9 @@
+pdfplumber
+python-docx
+mammoth
+openpyxl
+python-pptx
+beautifulsoup4
+markdownify
+pandas
+streamlit>=1.35.0
